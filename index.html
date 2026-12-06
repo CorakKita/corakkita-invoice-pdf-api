@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invoice PDF Generator API — CorakKita</title>
+<meta name="description" content="Generate invoice PDFs from JSON via a simple API. Itemised totals, discount and tax included.">
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#17202a}code,pre{background:#f2f4f5;border-radius:8px}pre{padding:16px;overflow:auto}a{color:#0b6bcb}.btn{display:inline-block;background:#0b6bcb;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}</style></head>
+<body><h1>Invoice PDF Generator API</h1>
+<p>Generate clean invoice PDFs from JSON. Supports itemised lines, quantities, unit prices, discount, percentage tax and multi-page invoices. No invoice data is stored.</p>
+<p><a class="btn" href="https://rapidapi.com/EpoyRog/api/invoice-pdf-generator5">Get API access on RapidAPI</a></p>
+<h2>Endpoints</h2><ul><li><code>GET /health</code></li><li><code>POST /invoice</code> — returns PDF</li><li><code>POST /invoice/base64</code> — returns JSON with base64 PDF</li></ul>
+<h2>Example</h2><pre>{
+  "invoice_number": "INV-100",
+  "currency": "MYR",
+  "tax_rate": 6,
+  "discount": 10,
+  "items": [
+    {"description": "Design service", "quantity": 2, "unit_price": 50},
+    {"description": "Hosting", "quantity": 1, "unit_price": 20}
+  ]
+}</pre>
+<p>Example total: <strong>MYR 116.60</strong>.</p>
+<p>Plans: Free 25 requests/month, PRO US$5 for 500, ULTRA US$15 for 3,000.</p>
+</body></html>
